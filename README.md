@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Udaybagade/DSA/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Udaybagade/DSA/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Udaybagade/DSA/tree/master/0022-generate-parentheses) |
+| [1844-replace-all-digits-with-characters](https://github.com/Udaybagade/DSA/tree/master/1844-replace-all-digits-with-characters) |
 ## Sliding Window
 |  |
 | ------- |

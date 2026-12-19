@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Udaybagade/DSA/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Udaybagade/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Udaybagade/DSA/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Udaybagade/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Sliding Window
 |  |
 | ------- |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/Udaybagade/DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Udaybagade/DSA/tree/master/0733-flood-fill) |
 | [0997-find-the-town-judge](https://github.com/Udaybagade/DSA/tree/master/0997-find-the-town-judge) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Udaybagade/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Udaybagade/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Two Pointers
 |  |
@@ -45,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Udaybagade/DSA/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Udaybagade/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Udaybagade/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Udaybagade/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Greedy
 |  |
 | ------- |

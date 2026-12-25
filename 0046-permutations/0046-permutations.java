@@ -3,10 +3,10 @@ class Solution {
         List<List<Integer>> ans=new ArrayList<>();
         List<Integer> temp=new ArrayList<>();
         boolean[] flag=new boolean[nums.length];
-        per(ans,temp,nums,flag);
+        per(ans,temp,flag,nums);
         return ans;
     }
-    public void per(List<List<Integer>> ans,List<Integer> temp,int[] nums, boolean[] flag){
+    public void per(List<List<Integer>> ans,List<Integer> temp,boolean[] flag,int[] nums){
         if(temp.size()==nums.length){
             ans.add(new ArrayList<>(temp));
             return;
@@ -15,10 +15,9 @@ class Solution {
             if(flag[i])continue;
             temp.add(nums[i]);
             flag[i]=true;
-            per(ans,temp,nums,flag);
+            per(ans,temp,flag,nums);
             temp.remove(temp.size()-1);
             flag[i]=false;
         }
-        return;
     }
 }

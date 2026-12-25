@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Udaybagade/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0128-longest-consecutive-sequence](https://github.com/Udaybagade/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/Udaybagade/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Udaybagade/DSA/tree/master/0229-majority-element-ii) |
 | [0997-find-the-town-judge](https://github.com/Udaybagade/DSA/tree/master/0997-find-the-town-judge) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Udaybagade/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/Udaybagade/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/Udaybagade/DSA/tree/master/0169-majority-element) |
 | [0200-number-of-islands](https://github.com/Udaybagade/DSA/tree/master/0200-number-of-islands) |
+| [0229-majority-element-ii](https://github.com/Udaybagade/DSA/tree/master/0229-majority-element-ii) |
 | [0695-max-area-of-island](https://github.com/Udaybagade/DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Udaybagade/DSA/tree/master/0733-flood-fill) |
 | [0997-find-the-town-judge](https://github.com/Udaybagade/DSA/tree/master/0997-find-the-town-judge) |
@@ -124,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Udaybagade/DSA/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/Udaybagade/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Udaybagade/DSA/tree/master/0229-majority-element-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Udaybagade/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
 |  |
@@ -153,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Udaybagade/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Udaybagade/DSA/tree/master/0229-majority-element-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Udaybagade/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Brainteaser
 |  |
@@ -167,4 +171,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Udaybagade/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Udaybagade/DSA/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->

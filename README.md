@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Udaybagade/DSA/tree/master/0039-combination-sum) |
 | [0053-maximum-subarray](https://github.com/Udaybagade/DSA/tree/master/0053-maximum-subarray) |
 | [0128-longest-consecutive-sequence](https://github.com/Udaybagade/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0152-maximum-product-subarray](https://github.com/Udaybagade/DSA/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/Udaybagade/DSA/tree/master/0169-majority-element) |
 | [0200-number-of-islands](https://github.com/Udaybagade/DSA/tree/master/0200-number-of-islands) |
 | [0229-majority-element-ii](https://github.com/Udaybagade/DSA/tree/master/0229-majority-element-ii) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Udaybagade/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/Udaybagade/DSA/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/Udaybagade/DSA/tree/master/0053-maximum-subarray) |
+| [0152-maximum-product-subarray](https://github.com/Udaybagade/DSA/tree/master/0152-maximum-product-subarray) |
 ## Backtracking
 |  |
 | ------- |

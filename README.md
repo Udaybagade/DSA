@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Udaybagade/DSA/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Udaybagade/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0128-longest-consecutive-sequence](https://github.com/Udaybagade/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0169-majority-element](https://github.com/Udaybagade/DSA/tree/master/0169-majority-element) |
 | [0997-find-the-town-judge](https://github.com/Udaybagade/DSA/tree/master/0997-find-the-town-judge) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Udaybagade/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Udaybagade/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0039-combination-sum](https://github.com/Udaybagade/DSA/tree/master/0039-combination-sum) |
 | [0128-longest-consecutive-sequence](https://github.com/Udaybagade/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0169-majority-element](https://github.com/Udaybagade/DSA/tree/master/0169-majority-element) |
 | [0200-number-of-islands](https://github.com/Udaybagade/DSA/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/Udaybagade/DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Udaybagade/DSA/tree/master/0733-flood-fill) |
@@ -119,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Udaybagade/DSA/tree/master/0015-3sum) |
+| [0169-majority-element](https://github.com/Udaybagade/DSA/tree/master/0169-majority-element) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Udaybagade/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
 |  |
@@ -147,9 +150,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Udaybagade/DSA/tree/master/0169-majority-element) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Udaybagade/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Brainteaser
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Udaybagade/DSA/tree/master/0319-bulb-switcher) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Udaybagade/DSA/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Udaybagade/DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
